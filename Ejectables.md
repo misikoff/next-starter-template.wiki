@@ -1,0 +1,18 @@
+If a package is not listed below, it can be removed by a simple `yarn remove <package name>`. The instructions detail removing more complex parts of the app.
+
+### Prettier
+1. `yarn remove eslint-config-prettier && yarn remove  eslint-plugin-prettier && yarn remove prettier && yarn remove prettier-plugin-tailwind`
+2.  `rm .prettierrc`
+
+### TailwindCSS
+1. `yarn remove prettier-plugin-tailwind && yarn remove tailwindcss && yarn remove postcss && yarn remove autoprefixer && yarn remove @tailwindcss/typography && yarn remove @tailwindcss/forms`
+2. `rm tailwind.config.js && rm postcss.config.js`
+3. remove `import 'tailwindcss/tailwind.css'` from `pages/_app.tsx`
+
+### Markdown (.mdx) Support
+1. `yarn remove @mdx-js/loader && yarn remove @next/mdx && yarn remove next-mdx-remote && yarn remove gray-matter`
+2. `rm -r content && rm pages/content-example.tsx`
+3. remove `withMDX` from `next.config.js`
+4. remove `'md', 'mdx'` from pageExtensions property in `next.config.js`
+    
+   
