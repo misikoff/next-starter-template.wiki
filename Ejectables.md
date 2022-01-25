@@ -7,7 +7,7 @@ If a package is not listed below, it can be removed by a simple `yarn remove <pa
 4. `rm .eslintrc.js`
 
 ### Prettier
-1. `yarn remove eslint-config-prettier && yarn remove eslint-plugin-prettier && yarn remove prettier && yarn remove prettier-plugin-tailwind`
+1. `yarn remove eslint-config-prettier && yarn remove eslint-plugin-prettier && yarn remove prettier && yarn remove prettier-plugin-tailwindcss`
 2.  `rm .prettierrc`
 
 ### Lint-Staged
